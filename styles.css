@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f9;
+  color: #333;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #2980b9;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Card sections */
+.card {
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 4px;
+  background: #27ae60;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #219150;
+}
+
+/* Box Model Diagram */
+.box-model {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.margin {
+  background: #f53287;
+  padding: 15px;
+}
+
+.border {
+  background: #44e8f1;
+  padding: 15px;
+}
+
+.padding {
+  background: #dfea05;
+  padding: 15px;
+}
+
+.content {
+  background: #ee5d5d;
+  padding: 20px;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+}
